@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "looker-toolbox": {
+      "command": "/home/xbill/looker-mcp-agy/toolbox",
+      "args": ["--stdio", "--prebuilt", "looker,looker-dev"],
+      "env": {
+        "LOOKER_BASE_URL": "<LOOKER_BASE_URL>",
+        "LOOKER_CLIENT_ID": "<LOOKER_CLIENT_ID>",
+        "LOOKER_CLIENT_SECRET": "<LOOKER_CLIENT_SECRET>",
+        "LOOKER_VERIFY_SSL": "true"
+      }
+    }
+  }
+}
